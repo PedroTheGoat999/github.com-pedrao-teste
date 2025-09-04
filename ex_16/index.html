@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello world</title>
+</head>
+
+<body>
+    <h1> BOM DIA </h1>
+    
+
+    <p id="soma"></p>
+
+    <script>
+       let n1 = parseFloat(prompt("Digita um numero ai:"))
+       let n2 = parseFloat(prompt("Digita outro numero ai:"))
+
+       let soma = n1 + n2
+       let sub = n1 - n2
+       let multi = n1 * n2
+       let div = (n1 / n2).toFixed(2)
+       let media = ((n1 + n2) / 2).toFixed(2)
+       let resto = n1 % n2
+
+       document.getElementById("soma").innerHTML = 
+       `A soma do numero ${n1} com o ${n2} é de ${soma}<br><br>
+       A subtração do numero ${n1} com o ${n2} é de ${sub}<br><br>
+       A multiplicação do numero ${n1} com o ${n2} é de ${multi}<br><br>
+       A divisão do numero ${n1} com o ${n2} é de ${div} <br><br>
+       A média do numero ${n1} com o ${n2} é de ${media} <br><br>
+       A resto do numero ${n1} com o ${n2} é de ${resto}`
+
+
+
+
+    </script>
+    
+</body>
+
+</html>
